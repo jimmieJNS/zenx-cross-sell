@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && PHP_SAPI !== 'cli') { die('Illegal Access'); }
 /**
  * zenX Cross Sell — manager.
  * Manual related/accessory/upsell links, frequently-bought-together
@@ -10,7 +11,7 @@
  */
 class ZenxCrossSellManager
 {
-    public const VERSION = 'v1.0.2';
+    public const VERSION = 'v1.0.3';
     public const TYPES = ['related', 'accessory', 'upsell', 'alternative'];
 
     public static function e($v): string
