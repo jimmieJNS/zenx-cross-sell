@@ -10,7 +10,7 @@
  */
 class ZenxCrossSellManager
 {
-    public const VERSION = 'v1.0.1';
+    public const VERSION = 'v1.0.2';
     public const TYPES = ['related', 'accessory', 'upsell', 'alternative'];
 
     public static function e($v): string

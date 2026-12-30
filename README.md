@@ -1,6 +1,6 @@
 # zenX Cross Sell
 
-Cross-sell and upsell suite for Zen Cart 2.2.2 / 2.2.3. Encapsulated plugin, no core edits.
+Cross-sell and upsell suite for Zen Cart 2.0.0 through 2.2.3. Encapsulated plugin, no core edits.
 
 ## What it does
 
@@ -40,3 +40,7 @@ Catalog > zenX Cross Sell.
   (with your DB prefix).
 
 GPL-2.0. Original zenX code.
+
+## Compatibility and changelog
+
+- **v1.0.2 (2026-12-23):** Zen Cart **2.0.0 through 2.2.3**, PHP 8.0 or later (Zen Cart 2.2.x itself requires PHP 8.2+). Installer compatibility for Zen Cart 2.0.0/2.0.1 (ScriptedInstallHelpers arrived in 2.0.1 and the configuration-group signature changed in 2.1.0). No settings, data or feature changes.
